@@ -18,7 +18,7 @@ namespace PruebaWPF
     {
         public MainWindow()
         {
-            InitializeComponent();
+            
         }
     }
 }
